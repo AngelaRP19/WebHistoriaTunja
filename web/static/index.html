@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cronista de Tunja</title>
+  <meta name="description" content="Un chat que responde preguntas sobre la historia de Tunja y sus lugares, citando sus fuentes.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="saltar" href="#chat">Ir al chat</a>
+
+  <header class="cabecera">
+    <img class="banner" src="encabezado.webp" width="1600" height="1987" alt="Ilustración generada con IA: una mujer muisca con manta de rombos y diadema dorada, de pie junto a un pozo de piedra, con cerros verdes y terrazas al fondo.">
+    <svg class="espiral" viewBox="0 0 80 80" role="img" aria-label="Espiral cuadrada decorativa" focusable="false">
+      <path d="M8 8 H72 V72 H16 V24 H56 V56 H32 V40 H44" />
+    </svg>
+    <div class="cabecera-texto">
+      <h1>Cronista de Tunja</h1>
+      <p class="subtitulo">Un chat que responde sobre la historia de Tunja y sus lugares, del Hunza muisca a la ciudad colonial, y cita sus fuentes.</p>
+    </div>
+  </header>
+  <div class="greca" aria-hidden="true"></div>
+
+  <main>
+    <section class="presentacion" aria-labelledby="t-alcance">
+      <h2 id="t-alcance">¿Qué puedes preguntarle?</h2>
+      <p>El cronista cuenta la historia de Tunja y de sus lugares históricos: el Hunza muisca, la fundación española de 1539, el título de ciudad de 1541, la ciudad colonial, su pintura mural, la Plaza Mayor y la protección del centro histórico. Cada respuesta cita los documentos en los que se apoya.</p>
+    </section>
+
+    <section aria-labelledby="t-muiscas">
+      <h2 id="t-muiscas">Antes de Tunja: los muiscas de Hunza</h2>
+      <p class="intro">Los muiscas son un pueblo con descendientes vivos hoy: esta sección habla de su historia, no de algo que terminó. Lo que viene de la tradición oral se cuenta como tal, con «según la leyenda».</p>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Hunza, antes de Tunja</h3>
+          <p>Hunza fue un asentamiento del pueblo muisca. En ese mismo lugar los españoles fundaron Tunja en 1539, y en 1541 recibió el título de ciudad.</p>
+        </article>
+
+        <article class="tarjeta">
+          <h3>El zaque</h3>
+          <p>El zaque era el gobernante muisca de Hunza. No lo confundas con Hunzahúa: Hunza es un lugar, y Hunzahúa es el nombre del zaque que aparece en la leyenda.</p>
+        </article>
+
+        <article class="tarjeta">
+          <h3>Los Cojines del Zaque</h3>
+          <p>Es uno de los sitios muiscas de Tunja que el cronista conoce por sus fuentes. Aquí no se afirma nada que no esté en ellas: pregúntale al cronista qué dicen.</p>
+          <button type="button" class="preguntar-sitio" data-pregunta="¿Qué son los Cojines del Zaque?">Preguntar por este sitio</button>
+        </article>
+
+        <article class="tarjeta">
+          <h3>El Pozo de Hunzahúa</h3>
+          <p>Según la leyenda, Hunzahúa fue el zaque de Hunza, y de este pozo se cuenta una historia de un tesoro. Es tradición oral, no un hecho documentado.</p>
+          <button type="button" class="preguntar-sitio" data-pregunta="¿Qué es el Pozo de Hunzahúa?">Preguntar por este sitio</button>
+        </article>
+
+        <article class="tarjeta">
+          <h3>El Cercado Grande de los Santuarios</h3>
+          <p>Es otro de los sitios muiscas que el cronista conoce por sus fuentes. Aquí no se afirma nada que no esté en ellas: pregúntale al cronista qué dicen.</p>
+          <button type="button" class="preguntar-sitio" data-pregunta="¿Qué es el Cercado Grande de los Santuarios?">Preguntar por este sitio</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="chat" class="chat" aria-labelledby="t-chat">
+      <h2 id="t-chat">Pregúntale al cronista</h2>
+
+      <div class="ejemplos" role="group" aria-label="Preguntas de ejemplo">
+        <button type="button" class="ejemplo">¿Quién fundó Tunja y en qué año?</button>
+        <button type="button" class="ejemplo">¿Cuáles son los lugares históricos de Tunja?</button>
+        <button type="button" class="ejemplo">¿Qué es el Pozo de Hunzahúa?</button>
+      </div>
+
+      <div id="historial" class="historial" role="log" aria-live="polite" aria-label="Conversación con el cronista" tabindex="0">
+        <p class="vacio" id="vacio">Aún no hay mensajes. Escribe una pregunta o elige una de ejemplo.</p>
+      </div>
+
+      <form id="formulario" class="formulario" autocomplete="off">
+        <label for="pregunta">Tu pregunta</label>
+        <div class="fila">
+          <input id="pregunta" name="pregunta" type="text" maxlength="500" required placeholder="Escribe tu pregunta sobre Tunja">
+          <button type="submit" id="enviar" class="primario">Preguntar</button>
+        </div>
+      </form>
+
+      <div class="acciones">
+        <button type="button" id="nueva" class="secundario">Nueva conversación</button>
+      </div>
+
+      <p class="alcance">Respondo solo con 14 fuentes sobre la historia de Tunja. No doy horarios, precios ni temas fuera de la historia. Es un proyecto académico informativo.</p>
+    </section>
+  </main>
+
+  <div class="greca" aria-hidden="true"></div>
+  <footer class="pie">
+    <p>Proyecto final · Bootcamp NODO / EAFIT · Angela Rocío Peña Machuca</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

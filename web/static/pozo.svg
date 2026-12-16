@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360">
+  <rect width="320" height="360" rx="14" fill="#e3ecd9"/>
+  <!-- sol y cerros -->
+  <circle cx="240" cy="70" r="30" fill="#d4a537"/>
+  <circle cx="240" cy="70" r="18" fill="none" stroke="#fffaf0" stroke-width="3"/>
+  <path d="M0 230 L70 150 L130 215 L200 140 L320 240 V360 H0 Z" fill="#a9c29a"/>
+  <path d="M0 270 L90 205 L170 262 L260 200 L320 250 V360 H0 Z" fill="#6f9a62"/>
+  <!-- suelo -->
+  <rect x="0" y="290" width="320" height="70" fill="#2f5d3a"/>
+  <path d="M0 296 H20 V290 H40 V284 H60 V290 H80 V296 H100 V290 H120 V284 H140 V290 H160 V296 H180 V290 H200 V284 H220 V290 H240 V296 H260 V290 H280 V284 H300 V290 H320"
+        fill="none" stroke="#d4a537" stroke-width="3"/>
+  <!-- pozo -->
+  <ellipse cx="228" cy="312" rx="62" ry="16" fill="#5a4533"/>
+  <ellipse cx="228" cy="306" rx="62" ry="16" fill="#7a5a3d"/>
+  <ellipse cx="228" cy="306" rx="46" ry="10" fill="#1d2f3a"/>
+  <path d="M200 304 q14 -4 28 0 q14 4 28 0" fill="none" stroke="#7fb3c9" stroke-width="2"/>
+  <!-- figura: manta con rombos -->
+  <path d="M92 150 H148 L170 322 H70 Z" fill="#9c3f26"/>
+  <path d="M70 322 H170 L166 300 H74 Z" fill="#7d311d"/>
+  <g fill="none" stroke="#d4a537" stroke-width="3">
+    <path d="M120 176 L138 200 L120 224 L102 200 Z"/>
+    <path d="M120 232 L134 252 L120 272 L106 252 Z"/>
+  </g>
+  <path d="M82 170 H158" stroke="#2f5d3a" stroke-width="8"/>
+  <!-- brazos -->
+  <path d="M96 158 L72 218 L84 224 L108 170 Z" fill="#9c3f26"/>
+  <path d="M144 158 L176 206 L164 214 L132 170 Z" fill="#9c3f26"/>
+  <circle cx="78" cy="224" r="8" fill="#a8683c"/>
+  <circle cx="170" cy="212" r="8" fill="#a8683c"/>
+  <!-- cabello y rostro -->
+  <path d="M120 66 C86 66 80 108 90 152 H150 C160 108 154 66 120 66 Z" fill="#1f130b"/>
+  <ellipse cx="120" cy="104" rx="25" ry="31" fill="#a8683c"/>
+  <path d="M94 96 C98 70 142 70 146 96 C136 82 104 82 94 96 Z" fill="#1f130b"/>
+  <path d="M104 100 h8 M128 100 h8" stroke="#1f130b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M112 120 q8 6 16 0" fill="none" stroke="#6b3a1f" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- diadema -->
+  <path d="M92 80 H148" stroke="#d4a537" stroke-width="6"/>
+  <path d="M100 80 l6 -10 l6 10 l6 -10 l6 10 l6 -10 l6 10" fill="none" stroke="#d4a537" stroke-width="3"/>
+  <!-- espiral -->
+  <path d="M28 40 H92 V96 H44 V56 H76 V80 H58" fill="none" stroke="#2f5d3a" stroke-width="4" stroke-opacity=".55"/>
+</svg>
